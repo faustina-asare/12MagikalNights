@@ -1,0 +1,31 @@
+
+import { DateInterest } from './types';
+
+export const DEFAULT_INTERESTS: DateInterest[] = [
+  { id: '1', label: 'Bake a Sweet Treat', selected: false },
+  { id: '2', label: 'DIY Photo Booth Session', selected: false },
+  { id: '3', label: 'Paint Custom Mugs', selected: false },
+  { id: '4', label: 'Karaoke Night', selected: false },
+  { id: '5', label: 'Charades Battle', selected: false },
+  { id: '6', label: '90s & 2000s Throwback', selected: false },
+  { id: '7', label: 'Spooky Movie Marathon', selected: false },
+  { id: '8', label: 'Watch a Doc & Debate', selected: false },
+  { id: '9', label: 'Stargazing at Aburi', selected: false },
+  { id: '10', label: 'Homemade Spa Day', selected: false },
+  { id: '11', label: 'Friendship Bracelet Workshop', selected: false },
+  { id: '12', label: 'Solve a 200 Piece Puzzle', selected: false },
+  { id: '13', label: 'Cook an International Dish', selected: false },
+  { id: '14', label: 'Cook a Local Dish', selected: false },
+  { id: '15', label: 'Make a Music Video', selected: false },
+  { id: '16', label: 'Do Each Other’s Makeup', selected: false },
+  { id: '17', label: 'Blindfold Taste Challenge', selected: false },
+  { id: '18', label: 'Wine Tasting', selected: false },
+  { id: '19', label: 'Arcade Games', selected: false },
+  { id: '20', label: 'Movie Under the Stars', selected: false },
+  { id: '21', label: 'Go Swimming', selected: false },
+  { id: '22', label: 'Pilates Session', selected: false },
+  { id: '23', label: 'Cycle through Aburi Botanical', selected: false },
+  { id: '24', label: 'Picnic', selected: false },
+  { id: '25', label: 'Book of the Month', selected: false },
+  { id: '26', label: 'Hiking Adventure', selected: false },
+];
